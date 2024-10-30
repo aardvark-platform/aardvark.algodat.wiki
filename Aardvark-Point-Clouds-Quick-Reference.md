@@ -12,6 +12,7 @@ Point data is read from a data source (file, url) and persisted into a store.
 * **Importing:** All file parsers produce `Chunk`s, which are persisted to a `Store`. During import, points are arranged in spatial subdivision datastructure, are given Level of Detail representation, and receive estimated Normals (if not present). References to on-disk data are stored in `PersistentRef<T>`.
     * [Example import](https://github.com/aszabo314/apparse/blob/de71af62648992ebcb88f6e2672bc9fb8fc439ca/src/apparse/Program.fs#L60) and [Example load of already-imported data](https://github.com/aszabo314/apparse/blob/4f298a19883f8d11974fea1180062d73b87664b5/src/apparse/Program.fs#L61).
 * Our commandline importer/viewer tool [is available here](https://github.com/aardvark-platform/aardvark.algodat/tree/master/src/Apps/Viewer).
+* [Change the colors of points to custom attributes (code)](https://notes.vrvis.at/bKpnr-JOSe-ytsu1s8ZQ4g)
 
 ## Filters & Queries
     
