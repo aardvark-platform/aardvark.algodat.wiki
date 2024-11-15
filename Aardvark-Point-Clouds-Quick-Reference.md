@@ -51,6 +51,8 @@ Our rendering is geared towards showing and interacting with many large-scale po
 type UniformScope with
     member x.MyUniform : V4d[] = uniform?StorageBuffer?MyUniform
 ```
+* [Insert custom point cloud shaders and get lower-level access to the Scene Graph node: example here](https://gist.github.com/aszabo314/78c1823cdb3868ce54ca49718fb528c1?permalink_comment_id=5284624#gistcomment-5284624)
+
 
 ---
 
